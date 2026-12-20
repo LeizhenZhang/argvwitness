@@ -31,4 +31,4 @@ python -m build
 python -m twine check dist/*
 ```
 
-Install the generated wheel in a clean environment and run `examples/defaults.py`. The local validation report lists actual results. License selection is pending maintainer review. No remote publication has been performed.
+Install the generated wheel in a clean environment and run `examples/defaults.py`. The local validation report lists actual results. Licensed under the MIT License. See [LICENSE](LICENSE). No remote publication has been performed.

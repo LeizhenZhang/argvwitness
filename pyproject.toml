@@ -7,6 +7,8 @@ name = "argvwitness"
 dynamic = ["version"]
 description = "Compare trusted command-line parsers against saved argument arrays"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{name = "Leizhen Zhang"}]
 dependencies = []
@@ -26,3 +28,7 @@ testpaths = ["tests"]
 [tool.ruff]
 target-version = "py310"
 line-length = 100
+
+[project.urls]
+Source = "https://github.com/LeizhenZhang/argvwitness"
+Issues = "https://github.com/LeizhenZhang/argvwitness/issues"
