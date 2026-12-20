@@ -32,3 +32,5 @@ line-length = 100
 [project.urls]
 Source = "https://github.com/LeizhenZhang/argvwitness"
 Issues = "https://github.com/LeizhenZhang/argvwitness/issues"
+Documentation = "https://leizhenzhang.github.io/argvwitness/"
+Changelog = "https://github.com/LeizhenZhang/argvwitness/blob/main/CHANGELOG.md"
